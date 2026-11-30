@@ -1,9 +1,9 @@
 class Milo < Formula
   desc "Git-aware file, history, diff and usage panes for your terminal"
   homepage "https://usemilo.net"
-  url "https://github.com/mcc0x/milo/releases/download/v0.1.9/milo-aarch64-apple-darwin", using: :nounzip
-  version "0.1.9"
-  sha256 "7f2f0349d33fa25765c9bce92d0e6fdf1b1d01ffa8e8dbc74fcfa4f7daaf2e2d"
+  url "https://github.com/mcc0x/milo/releases/download/v0.1.10/milo-aarch64-apple-darwin", using: :nounzip
+  version "0.1.10"
+  sha256 "41023d570c78aaf672fb3a5a70dbe5ef0efc574ea034302efff48daaef8f9ef0"
   license "MIT"
 
   depends_on arch: :arm64
